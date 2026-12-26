@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python3 -m pip install pytest
+      - name: Run all 12 labs standalone
+        run: |
+          set -e
+          for f in stages/stage-*/lab.py; do
+            echo "=== Running $f ==="
+            python3 "$f"
+          done
+      - name: Run pytest suite
+        run: pytest -v

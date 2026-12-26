@@ -7,8 +7,8 @@ Hands-on learning playground built from [Suraj Sharma's 12-stage Agentic AI road
    ```bash
    python3 stages/stage-01-planning-loops/lab.py
    ```
-2. **Import the lesson pack into NotebookLM:**
-   Open the Google Drive folder: [Agentic AI Engineering - NotebookLM Pack](https://drive.google.com/drive/folders/1PYpKXpGTOb1sd2WXFgBdBj_61ekiKTQs)
+2. **Open your NotebookLM Tutor:**
+   [Agentic AI Engineering NotebookLM](https://notebook.google.com/notebook/06142cba-3c9a-40c6-82b4-7a69c7d53213) · Source Pack: [Google Drive Folder](https://drive.google.com/drive/folders/1PYpKXpGTOb1sd2WXFgBdBj_61ekiKTQs)
 3. **Ask NotebookLM to teach you Stage 1** using the copy-paste prompts in [`NOTEBOOKLM_GUIDE.md`](NOTEBOOKLM_GUIDE.md).
 
 ## The 12 Stages

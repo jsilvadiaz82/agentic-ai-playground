@@ -1,0 +1,10 @@
+{
+  "name": "agentic-ai-playground",
+  "python": "3.12",
+  "setup": [
+    "python3 --version",
+    "python3 -m pip install --quiet pytest"
+  ],
+  "verify": "pytest -v",
+  "notes": "All 12 labs run offline using Python stdlib only. No paid API keys required."
+}
